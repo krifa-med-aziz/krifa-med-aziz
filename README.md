@@ -1,22 +1,28 @@
-<h1 align="center">Hi , I'm Mohamed Aziz Krifa <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-## :sassy_man: About me
-
-- :school: I am currently pursuing a Software Engineering degree at the Higher Institute of Applied Science and Technology of Sousse.
-- :technologist: I love using Software as a solution for every Problem.
-- :thinking: I’m currently open for: `A freelance project` or a new `part-time job opportunity`.
-- :nerd_face: Always `learning new things.`
-
-<br>
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> Connect with me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050F2C,50:003F88,100:00AEFF&height=185&section=header&text=Mohamed%20Aziz%20Krifa&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%E2%80%A2%20Technical%20Lead%20%40%20GDGC%20ISSAT%20Sousse&descSize=16&descAlignY=60&descColor=2DDE98&animation=fadeIn" alt="Header Banner" width="100%"/>
+  <br/>
+  <a href="https://mohamedazizkrifa.dev/" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00AEFF&center=true&vCenter=true&width=650&height=30&lines=Building+scalable+full-stack+%26+AI+products;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+FastAPI;5%2B+production+products+shipped;Open+to+freelance%2C+part-time+%26+full-time+roles" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
-	<a href="mailto:krifaaziz10@gmail.com" target="_blank"><img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
-	<a href="https://github.com/krifa-med-aziz" target="_blank"><img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
-	<a href="https://linkedin.com/in/mohamed-aziz-krifa" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-	<a href="https://mohamedazizkrifa.dev/" target="_blank"><img src="https://img.shields.io/badge/portfolio-%23000000.svg?style=plastic&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://mohamedazizkrifa.dev/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-050F2C?style=for-the-badge&logo=googleearth&logoColor=2DDE98" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/mohamed-aziz-krifa" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:krifaaziz10@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
+
+---
+
+## 👨‍💻 About Me
+
+- 💻 **Full-Stack Engineer** & Software Engineering student at **ISSAT Sousse** (Class of 2028).
+- 🤖 Currently diving into **AI Engineering**, bridging scalable full-stack architectures with intelligent systems.
+- ⚡ **Core Focus:** Production-grade web/mobile apps (`React`, `Next.js`, `TypeScript`, `Node.js`, `FastAPI`), real-time systems, and secure auth.
+- 🚀 **Technical Lead** at **GDGC ISSAT Sousse**, driving technical workshops and engineering initiatives.
+- 🟢 **Available for:** `Freelance Projects`, `Part-Time`, and `Full-Time` engineering roles.
+
+---
 
 ## 🛠️ My Skills
 
@@ -55,6 +61,8 @@
 
 <br/>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050F2C,50:003F88,100:00AEFF&height=100&section=footer" alt="Footer Banner" width="100%"/>
+</p>
 
-Last Edited on: 02/11/2026
+Last Edited on: 06/12/2026
